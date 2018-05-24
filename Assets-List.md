@@ -1,4 +1,4 @@
-Gamepiece Art Assets (each 1 tile):
+**Gamepiece Art Assets (each 1 tile):**
 * Ground Tiles (6)
   * (landscape types)
 * Monsters (min 3)
@@ -8,7 +8,7 @@ Gamepiece Art Assets (each 1 tile):
   * Body
   * Weapon
 
-UI Art Assets:
+**UI Art Assets:**
 * Gameboard (6 x 6)
 * Tile palette
 * Monster box
@@ -16,6 +16,6 @@ UI Art Assets:
   * Avatar board
   * Bits palette
 
-Wireframes:
+**Wireframes:**
 
 ![](https://github.com/joe307bad/fedex/blob/AmandaBranch/Assets.fedex/game_board.png)
