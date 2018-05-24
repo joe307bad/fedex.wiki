@@ -1,4 +1,4 @@
-Gamepiece Art Assets (1 tile):
+Gamepiece Art Assets (each 1 tile):
 * Ground Tiles (6)
   * (landscape types)
 * Monsters (min 3)
