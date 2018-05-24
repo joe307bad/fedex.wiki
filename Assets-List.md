@@ -1,9 +1,9 @@
-Gamepiece Art Assets:
+Gamepiece Art Assets (1 tile):
 * Ground Tiles (6)
   * (landscape types)
 * Monsters (min 3)
   * (monster types)
-* Avatar bits (min 4 of each)
+* Avatars (min 4) - composed of bits:
   * Head
   * Body
   * Weapon
