@@ -16,6 +16,3 @@
   * Avatar board
   * Bits palette
 
-**Wireframes:**
-
-![](https://github.com/joe307bad/fedex/blob/AmandaBranch/Assets.fedex/game_board.png)
