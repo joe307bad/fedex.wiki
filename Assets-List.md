@@ -9,9 +9,12 @@ Gamepiece Art Assets (each 1 tile):
   * Weapon
 
 UI Art Assets:
-* Gameboard (10 x 10?)
+* Gameboard (6 x 6)
 * Tile palette
 * Monster box
 * Avatar creation UI
   * Avatar board
   * Bits palette
+
+Wireframes:
+
